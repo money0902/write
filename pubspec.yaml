@@ -1,0 +1,45 @@
+name: write
+description: A Flutter project.
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  archive: ^3.6.1
+  crypto: ^3.0.7
+  ffi: ^2.2.0
+  flutter:
+    sdk: flutter
+  go_router: ^17.5.0
+  http: ^1.2.2
+  intl: ^0.20.3
+  markdown_widget: ^2.3.2+8
+  path: ^1.9.1
+  path_provider: ^2.1.6
+  pdf: ^3.11.1
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.6
+  sqflite: ^2.4.2+1
+  sqflite_common_ffi: ^2.4.0+3
+  sqlite3_flutter_libs: ^0.6.0+eol
+  supabase_flutter: ^2.18.3
+  uuid: ^4.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # assets:
+  #   - assets/images/
+  # fonts:
+  #   - family:
+  #     fonts:
+  #       - asset: assets/fonts/

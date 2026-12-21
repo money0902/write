@@ -1,0 +1,28 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+pubspec.lock
+
+# 敏感信息，禁止提交
+项目记录.md
+*.secret
+.env
+
+# 本地密钥文件（不进仓库）
+lib/core/config/secrets.dart
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 个人记录副本
+项目记录.md_clean.md
+
+# 毕设开题报告辅助脚本（与 App 无关，含个人路径/学校信息，不进仓库）
+build_kaiti.py
+kaiti_content.py
